@@ -169,8 +169,8 @@ What each part does, and why it is set this way:
 | `device_options.retain: true` | **Strongly advised.** The add-on doesn't ask devices for their state at startup. It uses the retained MQTT messages instead. |
 | `device_options.optimistic: false` | **Strongly advised.** Ports then show what the device reports, not what was last sent to it. |
 
-The `active` and `passive` timeouts are in seconds. `active` is for mains powered devices, `passive` for battery
-powered ones. The values above mark a device offline much sooner than the z2m defaults.
+The `active` and `passive` timeouts are in minutes. `active` is for mains powered devices, `passive` for battery
+powered ones. The z2m defaults are 10 and 1500 (25 hours). The example gives mains powered devices one hour.
 
 If you use a network coordinator, set its address as the serial port:
 
